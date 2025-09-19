@@ -1,0 +1,75 @@
+/* Убираем стандартные отступы */
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  color: #2a3d45;
+  background: #f8f3e7;
+}
+
+/* Шапка с фото на весь экран */
+header {
+  background: url("avatar.jpg") no-repeat center center/cover;
+  height: 100vh; /* высота = весь экран */
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end; /* текст снизу */
+  color: white;
+  padding: 40px;
+}
+
+header h1 {
+  font-size: 36px;
+  margin: 0;
+  
+}
+
+header h2 {
+  font-size: 20px;
+  margin: 10px 0 0 0;
+  
+}
+
+/* Основные секции */
+section {
+  padding: 40px;
+  max-width: 900px;
+  margin: auto;
+  text-align: left; /* чтобы текст был ровный слева */
+}
+
+/* Заголовки */
+h2 {
+  margin-top: 0;
+  color: #444;
+  color: #2a3d45;
+}
+
+/* Список */
+ul {
+  list-style: none;
+  padding: 0;
+}
+
+ul li {
+  margin: 8px 0;
+  font-size: 18px;
+}
+
+/* Ссылки */
+a {
+  color: #bc6c25;
+  text-decoration: none;
+  font-weight: bold;
+}
+a:hover {
+  text-decoration: underline;
+}
+
+/* Подвал */
+footer {
+  text-align: center;
+  background: #111;
+  padding: 20px;
+  margin-top: 40px;
+  color: #efeded;
+}
